@@ -1,3 +1,4 @@
+
 ------------------ Guia de Estudos - JS -------------------
 
 Repositório dedicado às minhas anotações, resumos e exemplos práticos de JavaScript.
@@ -9,3 +10,4 @@ Padrão de anotações:
 2. Sintaxe: Como o código deve ser escrito
 3. Exemplo: Aplicação prática comentada.
 4. Observação(opcional): Boas práticas, pegadinhas ou regras importantes.
+
