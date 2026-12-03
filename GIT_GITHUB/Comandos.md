@@ -67,3 +67,19 @@ Clonar repositório remoto:
 2. cd meu-projeto
 3. git status
 4. git remote -v
+
+
+git add .
+git status
+git commit -m "Funções iniciais"
+git branch -M main
+git remote add origin https://github.com/lizzieeett-tech/Estudos_de_Programa-o.git
+git push -u origin main
+git branch Novas_Funcionalidades
+git branch
+git push -u origin main
+git pull origin main --allow-unrelated-histories
+git push -u origin main
+git add .
+git commit -m "Resolve conflito e junta históricos"
+git push -u origin main
