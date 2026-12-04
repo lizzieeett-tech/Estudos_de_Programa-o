@@ -33,12 +33,30 @@ Adicionar ao repositório:
 11. git remote -v --> mostra endereços configurados.
 12. git push -u origin main --> envia os commits e configura a associação entre a branch local e a remota.
 
+----BRANCHES----
 Criar outras branches:
-13. git branch NOMEDANOVABRANCH
-14. git branch
-15. git switch NOMEDANOVABRANCH
-16. git switch -c NOMEDANOVABRANCH
+- 2 jeitos:
+* git switch -c NOMEDANOVABRANCH --> Cria nova branch e troca para ela
+* git branch NOMEDANOVABRANCH --> Cria a branch
+-------
+2. git branch --> Mostra em qual branch você está
 
+--MERGE ENTRE BRANCHES--
+- 2 jeitos:
+//Terminal:
+1. git switch NOMEDABRANCHQUERECEBEALTERAÇÕES --> Vai para a branch desejada
+2. git merge NOMEDABRANCH (junta essa branch à branch desejada, precisa estar na que irá receber as alterações)
+---
+//Pull request:
+* BASE: branch que recebe a alteração
+* COMPARE: branch que irá passar os códigos
+--> Create pull request
+
+
+Remoção de branch:
+* git branch -d NOMEDABRANCH
+
+Explicações para commit:
 feature/	 Nova funcionalidade
 fix/	     Correção de erro
 docs/	     Documentação
