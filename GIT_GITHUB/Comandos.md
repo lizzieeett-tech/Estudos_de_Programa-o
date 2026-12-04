@@ -64,10 +64,8 @@ git fetch origin --> Busca informações e commits do remoto sem integrar à bra
 
 Clonar repositório remoto:
 1. git clone https://github.com/usuario/meu-projeto.git
-2. cd meu-projeto
-3. git config name
-4. git config email
-
-5. git add.
-6. git commit -m "minhas alterações"
-7. git push
+2. git config name
+3. git config email
+4. git add.
+5. git commit -m "minhas alterações"
+6. git push
