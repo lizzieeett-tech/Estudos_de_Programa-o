@@ -33,12 +33,31 @@ Adicionar ao repositório:
 11. git remote -v --> mostra endereços configurados.
 12. git push -u origin main --> envia os commits e configura a associação entre a branch local e a remota.
 
+--------------------------------------------BRANCHES--------------------------------------------
 Criar outras branches:
-13. git branch NOMEDANOVABRANCH
-14. git branch
-15. git switch NOMEDANOVABRANCH
-16. git switch -c NOMEDANOVABRANCH
+- 2 jeitos:
+* git switch -c NOMEDANOVABRANCH --> Cria nova branch e troca para ela
+* git branch NOMEDANOVABRANCH --> Cria a branch
+-------
+2. git branch --> Mostra em qual branch você está
 
+--MERGE ENTRE BRANCHES--
+- 2 jeitos:
+//Terminal:
+1. git switch NOMEDABRANCHQUERECEBEALTERAÇÕES --> Vai para a branch desejada
+2. git merge NOMEDABRANCH (junta essa branch à branch desejada, precisa estar na que irá receber as alterações)
+---
+//Pull request:
+* BASE: branch que recebe a alteração
+* COMPARE: branch que irá passar os códigos
+--> New pull request
+
+Remoção de branch:
+* git branch -d NOMEDABRANCH
+
+-------------------------------------------------------------------------------------------------
+
+Explicações para commit:
 feature/	 Nova funcionalidade
 fix/	     Correção de erro
 docs/	     Documentação
@@ -54,9 +73,6 @@ Merge entre branch:
 21. git switch main
 22. git merge NOMEDANOVABRANCH
 
-Remoção de branch:
-23. git branch -d NOMEDABRANCH
-
 Sincronizar:
 git push origin <branch> --> Envia commits locais à branch remota associada
 git pull origin <branch> --> Busca alterações remotas e integra à branch atual
@@ -64,6 +80,7 @@ git fetch origin --> Busca informações e commits do remoto sem integrar à bra
 
 Clonar repositório remoto:
 1. git clone https://github.com/usuario/meu-projeto.git
+<<<<<<< HEAD
 2. cd meu-projeto
 3. git status
 4. git remote -v
@@ -83,3 +100,10 @@ git push -u origin main
 git add .
 git commit -m "Resolve conflito e junta históricos"
 git push -u origin main
+=======
+2. git config name
+3. git config email
+4. git add.
+5. git commit -m "minhas alterações"
+6. git push
+>>>>>>> f4e28a912d382d682e8d7464e588707382f50151
