@@ -53,56 +53,34 @@
 
 //! --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+//TODO: SWITCHCASE
+    //? Pode ser entendido como um menu de opções
+        //? Você deve utilizar essa função quando tiver uma única variável e quer testar se ela é exatamente igual a valores fixos específicos
+    //! Não deve ser usado para fins de comparação (>, <), o switch testa apenas igualdades exatas.
+    //* Sintaxe:
+        let variável = "número1";
+            switch (codigocategoria) {
+        case 1:
+            console.log("Resposta");
+        break;
+        case 2: 
+            console.log("Resposta");
+        break;
+        default:
+            console.log("Resposta caso as duas forem falsas");
+        }
 
-let corSemaforo = "Amarelo";
+//! ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-     if(corSemaforo ==="Verde") {
-          alert("Siga");
-     }
-     else if(corSemaforo === "Amarelo") {
-          alert("Atenção!");
-     }
-     else {
-          alert("Pare o carro!");
-     }
+//TODO: OPERADOR TERNÁRIO
+    //? É uma forma curta e em uma única linha de escrever uma estrutura condicional simples
+    //? Só aceita 2 condições
+    //Sintaxe:
+        let variávelCondicional = "valor"
+        let variávelDefinitiva  = variávelCondicional >= valorDefinido ? "Mostre isso de verdadeiro" : "Mostre isso de falso";
 
-
-
-function switchEcase() {
-     // Pode ser entendido como um menu de opções
-          //Você deve utilizar essa função quando tiver uma única variável e quer testar se ela é exatamente igual a valores fixos específicos
-          //Não deve ser usado para fins de comparação (>, <), o switch testa apenas igualdades exatas.
-     //ESTRUTURA:
-          let variável = "número1";
-
-               switch (codigocategoria) {
-          case 1:
-               console.log("Resposta");
-            break;
-          case 2: 
-               console.log("Resposta");
-            break;
-          default:
-               console.log("Resposta caso as duas forem falsas");
-          }
-
-
-
-
-
-}
-operadores();
-
-
-function operadorTernário() {
-     //ESTRUTURA:
-           //(Expressão Lógica) ? "Caminho da verdade : "Caminho da falsidade";
-
-     //EXEMPLO:
-          let genero = "masculino";
-          let saudacao = (genero == "feminino") ? "Bem-vinda!" : "Bem-vindo!";
-               alert(saudacao);
+    //! EXEMPLO:
+        let BolasDeGude = 20;
+        let status = BolasDeGude >= 18 ? "Bolas de Gude suficiente" : "Bolas de Gude insuficiente";
                
-     //Ele é o único operador na programação que precisa de três partes para funcionar
-}
-operadorTernário();
+    //Ele é o único operador na programação que precisa de três partes para funcionar

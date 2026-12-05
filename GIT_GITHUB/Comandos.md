@@ -50,7 +50,7 @@ Criar outras branches:
 //Pull request:
 * BASE: branch que recebe a alteração
 * COMPARE: branch que irá passar os códigos
---> Create pull request
+--> New pull request
 
 Remoção de branch:
 * git branch -d NOMEDABRANCH
